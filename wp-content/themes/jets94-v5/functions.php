@@ -284,11 +284,11 @@ add_filter('the_content','url_to_blog_card');//本文表示をフック
       $article_url = get_permalink(); // 記事のURL
       $article_title = wp_title( ' | ', false, 'right' ) . get_bloginfo('name'); // 記事のタイトル
       $article_url_encode = urlencode($article_url); // 記事URLエンコード
-      $article_title_encode = urlencode($article_title." #nfljapan #dazn #nfl"); // 記事タイトルエンコード
+      $article_title_encode = urlencode($article_title." #nfljapan #dazn #nfl #ABEMA "); // 記事タイトルエンコード
 
       $url_encode=urlencode(get_permalink());
       $title_encode=urlencode(get_the_title());
-      $tw_title_encode=urlencode(get_the_title()." #nfljapan #dazn #nfl");
+      $tw_title_encode=urlencode(get_the_title()." #nfljapan #dazn #nfl #ABEMA ");
 
 //$the_content = <<<EOT
 //EOT;

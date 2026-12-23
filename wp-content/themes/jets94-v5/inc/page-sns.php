@@ -7,10 +7,10 @@ Template Name:Single-sns
 $article_url = get_permalink(); // 記事のURL
 $article_title = wp_title( ' | ', false, 'right' ) . get_bloginfo('name'); // 記事のタイトル
 $article_url_encode = urlencode($article_url); // 記事URLエンコード
-$article_title_encode = urlencode($article_title." #nfljapan #dazn #nfl"); // 記事タイトルエンコード
+$article_title_encode = urlencode($article_title." #nfljapan #dazn #nfl #ABEMA "); // 記事タイトルエンコード
 $url_encode=urlencode(get_permalink());
 $title_encode=urlencode(get_the_title());
-$tw_title_encode=urlencode(get_the_title()." #nfljapan #dazn #nfl\n※記事へは画像orURLをクリック\n");
+$tw_title_encode=urlencode(get_the_title()." #ABEMA #nfljapan #dazn #nfl \n※記事へは画像orURLをクリック\n");
 ?>
 <ul class="snsbtn">
   <li>
